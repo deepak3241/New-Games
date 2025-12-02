@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+body{
+    background-color: #0d0d0d;
+    color: #fff;
+}
+
+/* header style Secion */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #1a1a1a;
+    border-bottom: 2px solid #ff0055;
+}
+
+.logo{
+    font-size: 28px;
+    color: #ff0055;
+    font-weight: 700;
+}
+
+nav ul{
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    color: #ddd;
+    text-decoration: none;
+    font-size: 16pxp;
+}
+nav a:hover {
+    color: #ff0055;
+}
+
+/* Hero Section Styling */
+.hero{
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(to bottom, #1a1a1a, #0d0d0d);
+}
+
+.hero h2{
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p{
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.hero button{
+    padding: 12px 30px;
+    background-color: #ff0055;
+    color: white;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.hero button:hover{
+    background-color: #e6004d;
+}
+
+/* Games Cards Section */
+.games{
+    padding: 50px 30px;
+}
+
+.game-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+}
+.game-card{
+    background: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 10px;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.game-card:hover{
+    border-color: #ff0055;
+}
+
+.game-card img{
+    width: 100%;
+    display: block;
+}
+
+/* Footer Section Styling */
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #1a1a1a;
+    margin-top: 30px;
+}
